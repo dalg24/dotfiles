@@ -20,3 +20,7 @@
 	renames = true
 [push]
 	default = nothing
+[credential]
+	helper = /usr/local/bin/git-credential-manager
+[clone]
+	defaultRemoteName = upstream
